@@ -1,4 +1,4 @@
-```
+
 { 
   entities: {
       users: {
@@ -112,4 +112,3 @@
     register: ["That email is already registered", "Please use a password with the requirements", "That username is unavailable"]
   }
 }
-```
