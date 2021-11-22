@@ -1,12 +1,12 @@
-Welcome to the Discord_Clone wiki!
+Welcome to the Dischannel wiki!
 
-# Discord Proposal
+# Dischannel Proposal
 
 Heroku
 
-MVP
-Schema
-Routes
-Sample State
-Component
-Wireframe
+* [MVP](https://github.com/Williamsliam23/Discord_Clone/wiki/MVP-list)
+* [Schema](https://github.com/Williamsliam23/Discord_Clone/wiki/Schema)
+* [Routes](https://github.com/Williamsliam23/Discord_Clone/wiki/Backend-Routes)
+* [Sample State](https://github.com/Williamsliam23/Discord_Clone/wiki/Sample-State)
+* [Component]
+* [Wireframe]
