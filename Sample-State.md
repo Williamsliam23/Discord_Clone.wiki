@@ -27,78 +27,78 @@
              2: {
                 id: 2,
                 name: "Myrmadons",
-                owner_id: 2
+                ownerId: 2
              },
              3: {
                 id: 3,
                 name: "Greece",
-                owner_id: 1
+                ownerId: 1
              },
        },
      channels: {
                1: {
                   id: 1,
                   name: "Trojan Wall",
-                  server_id: 1
+                  serverId: 1
                },
                2: {
                   id: 2,
                   name: "Greek army",
-                  server_id: 1
+                  serverId: 1
                },
                3: {
                   id: 3,
                   name: "Nemean Lion",
-                  sever_id: 3
+                  severId: 3
                }
         },
      messages: {
                1: {
                   id: 1,
                   body: "I will fight bare handed",
-                  author_id: 1,
-                  channel_id: 3
+                  authorId: 1,
+                  channelId: 3
                },
                2: {
                   id: 2,
                   body: "Our walls are impenetrable",
-                  author_id: 2,
-                  channel_id: 1
+                  authorId: 2,
+                  channelId: 1
                },
                3: {
                   id: 3,
                   body: "I'm already inside",
-                  author_id: 2,
-                  channel_id: 1
+                  authorId: 2,
+                  channelId: 1
                },
                4: {
                   id: 4,
                   body: "?",
-                  author_id: 3,
-                  channel_id: 1
+                  authorId: 3,
+                  channelId: 1
                }
         },
      Joins: {
             1: {
                 id: 1,
-                user_id: 1,
-                server_id: 3
+                userId: 1,
+                serverId: 3
             },
 
             2: {
                 id: 2,
-                user_id: 2,
-                server_id: 1
+                userId: 2,
+                serverId: 1
             },
             3: {
                 id: 3,
-                user_id: 3,
-                server_id: 1
+                userId: 3,
+                serverId: 1
             },
             4: {
                 id: 4,
-                user_id: 2,
-                server_id: 2
+                userId: 2,
+                serverId: 2
             }
     },
   ui: {
