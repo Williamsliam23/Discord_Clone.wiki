@@ -56,7 +56,7 @@
 * channel_id foreign key reference to the channel that holds the message
 * author_id foreign key reference to the user who created the message
 
-# JOINS 
+# joins 
 
 |  column name | data type  | details  |
 |---|---|---|
