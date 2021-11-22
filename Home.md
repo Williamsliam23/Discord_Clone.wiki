@@ -1,5 +1,7 @@
 Welcome to the Dischannel wiki!
 
+Dischannel is a live messaging application based off the popular platform Discord.
+
 # Dischannel Proposal
 
 [Live Site Under construction](https://github.com/Williamsliam23/Discord_Clone/wiki/Home/)
