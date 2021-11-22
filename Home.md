@@ -2,7 +2,7 @@ Welcome to the Dischannel wiki!
 
 # Dischannel Proposal
 
-Heroku
+[Live Site Under construction](https://github.com/Williamsliam23/Discord_Clone/wiki/Home/)
 
 * [MVP](https://github.com/Williamsliam23/Discord_Clone/wiki/MVP-list)
 * [Schema](https://github.com/Williamsliam23/Discord_Clone/wiki/Schema)
