@@ -19,7 +19,6 @@
 
 ## 6. Direct messaging with private servers (2 days)
   * Messages only visible to the users within the private chat
-  * Not publicly seen as a server
   * Ability to delete private server
 
 ## 7. A production README (0.5 Days)
