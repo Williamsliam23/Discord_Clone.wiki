@@ -4,17 +4,15 @@
 ## 2. Hosting on Heroku (0.5 Day)
 
 ## 3. Live chat (3 days)
-  * Users can see each others messages in server and channels
+  * Users can see each other's messages in channels
   * Sent chats can be edited and deleted by the original user
-  * Websockets
+  * Websockets and Rails Action Cable implementation
 
 ## 4. Channels (2 days)
-  * Unique channels to be attached to servers that separate act independently
+  * Unique channels to be attached to servers
   * Creation and deletion of new channels
-  * Restricted access on channels
 
 ## 5. Servers (2 days)
-  * Servers are saved for later access
   * Users can generate servers and delete their own servers
   * Users can see the servers they are a part of and switch between them
 
